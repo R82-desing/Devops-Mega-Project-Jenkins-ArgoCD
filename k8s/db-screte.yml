@@ -5,6 +5,6 @@ metadata:
   namespace: project-40
 type: Opaque
 stringData:
-  MONGO_URI: "mongodb://mongo-service:27017/mydb"
-  REDIS_URI: "redis://redis-service:6379"
+  MONGODB_URI: "mongodb://mongodb-service:27017/mydb"
+  REDIS_URL: "redis://redis-service:6379"
   JWT_SECRET: "mysecretkey"

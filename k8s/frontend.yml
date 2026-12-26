@@ -4,6 +4,7 @@ metadata:
   name: frontend-deployment
   namespace: project-40
 spec:
+  replicas: 1
   selector:
     matchLabels:
       app: frontend
@@ -14,9 +15,9 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: rishabh282/frontend:latest
+        image: rishabh282/frontend:v1
         ports:
-        - containerPort: 5173
+        - containerPort: 80
 
 ---
 apiVersion: v1
@@ -25,11 +26,11 @@ metadata:
   name: frontend-service
   namespace: project-40
 spec:
+  type: NodePort
   selector:
     app: frontend
   ports:
-  - port: 5173
-    targetPort: 5173
+  - port: 80
+    targetPort: 80
     protocol: TCP
     nodePort: 30003
-

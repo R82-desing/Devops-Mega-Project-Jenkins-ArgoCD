@@ -4,6 +4,7 @@ metadata:
   name: mongodb-pvc
   namespace: project-40
 spec:
+  storageClassName: ""
   resources:
     requests:
       storage: 1Gi
