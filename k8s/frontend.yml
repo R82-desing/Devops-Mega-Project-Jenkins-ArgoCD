@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: rishabh282/frontend:v2.3
+        image: rishabh282/frontend:v2.4
         ports:
         - containerPort: 80
 
